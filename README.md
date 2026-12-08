@@ -2,7 +2,7 @@
 
 <ins>**CS Student @ UTEC**</ins>
 
-*I'm a **Computer Science student** based in Lima, Peru. Passionate about AI & ML Engineering, Full Stack Development, Systems Optimization and Cloud-Native Infrastructure.*
+*I'm a **Computer Science student** based in Lima, Peru. Passionate about AI Engineering, Full Stack Development, Systems Optimization and Cloud-Native Infrastructure.*
 
 <p align="left">
  <a href="https://sreateguibellido.xyz/" target="_blank"><img src="https://img.shields.io/badge/-PORTFOLIO-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio" /></a>&nbsp;
