@@ -12,19 +12,9 @@
 
 ## About me
 
-*3rd-year Computer Science Student. I always enjoy learning new things and giving my best to every project.*
+*3rd-year Computer Science Student based in Lima, Perú. I always enjoy learning new things and giving my best to every project.*
 
-```yaml
-company: "Open to internships or freelance projects!"
-currently_learning: ["LangGraph", "LangChain", "Rust", "NestJS"]
-2026_goals: 
-  [
-    "Survive my third year lol", 
-    "Land a role as an AI Engineer or Full Stack Developer",
-  ]
-```
-
-<p align="center">
+<p>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sebasreateguib&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" height="165" />
   &nbsp;&nbsp;
   <a href="https://git.io/streak-stats">
