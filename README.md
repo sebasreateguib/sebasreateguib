@@ -1,13 +1,13 @@
 <h1> Hello there, SR here. </h1>
 
-<ins>**CS Student @ UTEC**</ins>
+<p align="center">
+  <img src="./readme-banner.svg" alt="SR, CS student at UTEC in Lima" width="100%" />
+</p>
 
-*I'm a **Computer Science student** based in Lima, Peru. Passionate about AI Engineering, Full Stack Development, Systems Optimization and Cloud-Native Infrastructure.*
-
-<p align="left">
- <a href="https://sreateguibellido.xyz/" target="_blank"><img src="https://img.shields.io/badge/-PORTFOLIO-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sebasreateguib" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&v=2" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:reateguisebastian1@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<p align="center">
+  <a href="https://sreateguibellido.xyz/" target="_blank"><img src="https://img.shields.io/badge/-PORTFOLIO-282828?style=for-the-badge&logo=nextdotjs&logoColor=fabd2f" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sebasreateguib" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-282828?style=for-the-badge&logo=linkedin&logoColor=fabd2f&v=2" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:reateguisebastian1@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-282828?style=for-the-badge&logo=gmail&logoColor=fabd2f" alt="Gmail" /></a>
 </p>
 
 ---
