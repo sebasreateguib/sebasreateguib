@@ -1,13 +1,11 @@
-<h1> Hello there, SR here. </h1>
-
 <p align="center">
-  <img src="./readme-banner.svg" alt="SR, CS student at UTEC in Lima" width="100%" />
+  <img src="./banner.svg" alt="SR, CS student at UTEC in Lima" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://sreateguibellido.xyz/" target="_blank"><img src="https://img.shields.io/badge/-PORTFOLIO-282828?style=for-the-badge&logo=nextdotjs&logoColor=fabd2f" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sebasreateguib" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-282828?style=for-the-badge&logo=linkedin&logoColor=fabd2f&v=2" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:reateguisebastian1@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-282828?style=for-the-badge&logo=gmail&logoColor=fabd2f" alt="Gmail" /></a>
+ <a href="https://sreateguibellido.xyz/" target="_blank"><img src="https://img.shields.io/badge/-PORTFOLIO-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sebasreateguib" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&v=2" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:reateguisebastian1@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 ---
@@ -26,7 +24,7 @@ currently_learning: ["LangGraph", "LangChain", "Rust", "NestJS"]
   ]
 ```
 
-<p>
+<p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sebasreateguib&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" height="165" />
   &nbsp;&nbsp;
   <a href="https://git.io/streak-stats">
