@@ -9,7 +9,6 @@
 <circle cx="60" cy="32" r="7" fill="#ffbd2e"/>
 <circle cx="84" cy="32" r="7" fill="#27c93f"/>
 <text x="500" y="37" font-size="14" fill="#a89984" text-anchor="middle">sebasreateguib — zsh</text>
-<path d="M22 90V70H42M958 70H978V90M22 290V310H42M958 310H978V290" fill="none" stroke="#fff" stroke-opacity="0.3" stroke-width="2"/>
 <text x="55" y="100" font-size="18" fill="#fabd2f" >sebasreateguib@dev:~$</text>
 <clipPath id="type"><rect x="293" y="80" height="28" width="0"><animate attributeName="width" calcMode="discrete" begin="0.8s" dur="1.3s" fill="freeze" values="0;11;22;32;43;54;65;76;86;117"/></rect></clipPath>
 <text x="293" y="100" font-size="18" fill="#ebdbb2" clip-path="url(#type)">fastfetch</text>
@@ -22,7 +21,7 @@
 <text x="470" y="188" font-size="16" fill="#fe8019" xml:space="preserve">school   </text>
 <text x="566" y="188" font-size="16" fill="#a89984" >CS @ UTEC · 3rd year</text>
 <text x="470" y="216" font-size="16" fill="#fe8019" xml:space="preserve">lang     </text>
-<text x="566" y="216" font-size="16" fill="#a89984" >C++ · Python · TypeScript · Go</text>
+<text x="566" y="216" font-size="16" fill="#a89984" >C++ · Python · TypeScript · Go · Java</text>
 <text x="470" y="244" font-size="16" fill="#fe8019" xml:space="preserve">learning </text>
 <text x="566" y="244" font-size="16" fill="#a89984" >LangGraph · LangChain · Rust · NestJS</text>
 <text x="55" y="296" font-size="18" fill="#fabd2f" >sebasreateguib@dev:~$</text>
