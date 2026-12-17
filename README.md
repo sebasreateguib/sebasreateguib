@@ -12,21 +12,20 @@
 
 ## `~$ whoami`
 
-```json
-{
-  "focus": [
-    "Agentic AI",
-    "LLM retrieval systems",
-    "Full-Stack & Cloud Engineering"
-  ],
-  "architecture": [
-    "Multi-agent orchestration",
-    "Structured outputs",
-    "Microservices & Event-driven serverless architectures on AWS/GCP"
-  ],
-  "mindset": "I always enjoy learning new things and giving my best to every project."
-}
-```
+<table>
+  <tr>
+    <td><strong>Focus</strong></td>
+    <td>Agentic AI · LLM Retrieval Systems · Full-Stack & Cloud Engineering</td>
+  </tr>
+  <tr>
+    <td><strong>Architecture</strong></td>
+    <td>Multi-agent orchestration · Structured outputs · Microservices & Event-driven serverless (AWS/GCP)</td>
+  </tr>
+  <tr>
+    <td><strong>Mindset</strong></td>
+    <td>Always learning new things and giving my best to every project.</td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sebasreateguib&theme=highcontrast&title_color=ffffff&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" height="165" />
