@@ -44,6 +44,6 @@
 
 ## `~$ pkill -9 bugs`
 
-*Shooting down bugs before they reach prod lol.*
+*Shooting down bugs before they reach prod (lol).*
 
 ![Space Shooter Game](./game.gif)
