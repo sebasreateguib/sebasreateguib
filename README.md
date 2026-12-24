@@ -28,7 +28,7 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebasreateguib&theme=highcontrast&title_color=ffffff&hide_border=false&layout=compact" alt="Top Langs" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebasreateguib&theme=highcontrast&hide_border=false&layout=compact" alt="Top Langs" height="165" />
   &nbsp;&nbsp;
   <a href="https://git.io/streak-stats">
     <img src="https://github-readme-streak-stats.herokuapp.com?user=sebasreateguib&theme=highcontrast&border=ffffff&border_radius=4.5&hide_border=false" alt="GitHub Streak" height="165" />
