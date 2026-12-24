@@ -28,20 +28,10 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/sebasreateguib">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebasreateguib&theme=highcontrast&title_color=ffffff&hide_border=false&layout=compact"
-      alt="Top Langs"
-      height="165"
-    />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sebasreateguib&theme=highcontrast&title_color=ffffff&hide_border=false&layout=compact" alt="Top Langs" height="165" />
   &nbsp;&nbsp;
-  <a href="https://github.com/sebasreateguib">
-    <img
-      src="https://streak-stats.demolab.com/?user=sebasreateguib&theme=highcontrast&border_radius=4.5&hide_border=false"
-      alt="GitHub Streak"
-      height="165"
-    />
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=sebasreateguib&theme=highcontrast&border=ffffff&border_radius=4.5&hide_border=false" alt="GitHub Streak" height="165" />
   </a>
 </p>
 
